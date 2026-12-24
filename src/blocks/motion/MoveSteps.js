@@ -1,4 +1,6 @@
-(function () {
+(function register.Block.motion() {
   'use strict';
-  // Your code goes here
+  // Your blocks function
+  const sprites [{
+  }]
 })();
